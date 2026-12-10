@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Colorfly Studio | Generador de Paletas</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="encabezado">
+    <div class="contenedor">
+      <h1>Colorfly Studio</h1>
+      <p class="subtitulo">Generador de paletas de colores</p>
+    </div>
+  </header>
+
+  <main class="contenedor">
+    <!-- Panel de controles -->
+    <section class="panel-controles" aria-label="Configuración de la paleta">
+      <div class="grupo-control">
+        <label for="select-tamano">Cantidad de colores</label>
+        <select id="select-tamano" name="tamano">
+          <option value="6" selected>6 colores</option>
+          <option value="8">8 colores</option>
+          <option value="9">9 colores</option>
+        </select>
+      </div>
+
+      <div class="grupo-control">
+        <label for="select-formato">Formato principal</label>
+        <select id="select-formato" name="formato">
+          <option value="hex" selected>HEX (#RRGGBB)</option>
+          <option value="hsl">HSL (hsl(h, s%, l%))</option>
+        </select>
+      </div>
+
+      <div class="grupo-acciones">
+        <button type="button" id="btn-generar" class="btn btn-primario">
+          Generar paleta
+        </button>
+        <button type="button" id="btn-guardar" class="btn btn-secundario">
+          Guardar paleta
+        </button>
+      </div>
+    </section>
+
+    <!-- Visualización de la paleta actual -->
+    <section class="seccion-paleta" aria-labelledby="titulo-paleta">
+      <div class="seccion-cabecera">
+        <h2 id="titulo-paleta">Paleta actual</h2>
+        <p class="ayuda-texto">Haz clic en cualquier color para copiar su código HEXADECIMAL.</p>
+      </div>
+
+      <div id="paleta-grid" class="paleta-grid grid-6" aria-live="polite">
+        <!-- Las tarjetas se generan dinámicamente desde js/app.js -->
+      </div>
+    </section>
+
+    <!-- Sección de paletas guardadas en localStorage -->
+    <section class="seccion-guardadas" aria-labelledby="titulo-guardadas">
+      <h2 id="titulo-guardadas">Paletas guardadas</h2>
+      <p id="mensaje-vacio" class="mensaje-vacio">
+        Aun no has guardado ninguna paleta, usa el botón "Guardar paleta" para almacenar tus favoritas.
+      </p>
+      <div id="paletas-guardadas" class="guardadas-lista">
+        <!-- Las paletas guardadas se renderizan aquí -->
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie-pagina">
+    <div class="contenedor">
+      <p>Colorfly Studio MVP ©JuanFeArdila </p>
+    </div>
+  </footer>
+
+  <!-- Microfeedback (Toast accesible) -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
