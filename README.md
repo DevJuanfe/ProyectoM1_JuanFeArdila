@@ -4,6 +4,12 @@ Aplicación web estática e interactiva desarrollada como MVP para **Colorfly St
 
 **Autor:** Juan Felipe Ardila  
 **Demo en producción (GitHub Pages):** *(pega aquí tu URL cuando la actives, ej: https://DevJuanfe.github.io/ProyectoM1_JuanFeArdila)*
+## Documentación y Evidencias (Google Drive)
+
+> **Nota sobre la entrega:** En el apartado de entrega únicamente pude pegar el enlace de este repositorio de GitHub, por lo que dejo aquí de forma visible el acceso a la carpeta de Google Drive con la documentación y evidencias del proyecto.
+>
+> **Enlace a Google Drive:** [Abrir carpeta del Proyecto Integrador M1](https://drive.google.com/drive/folders/1297kPg7ZToptipBfFSFS1_76aBqxHhWX?usp=sharing)  
+> **URL directa:** https://drive.google.com/drive/folders/1297kPg7ZToptipBfFSFS1_76aBqxHhWX?usp=sharing
 
 
 ## Funcionalidades implementadas
